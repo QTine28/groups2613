@@ -433,7 +433,7 @@ function run(game) {
 // внизу с кнопкой «Отправить в чат», которая открывает диалог с ботом.
 (function () {
   const SCORE_CAP = { run: 100000, space: 500000, bricks: 500000, snake: 10000, race: 100000 };
-  const BOT_USERNAME = "SuperRasulBot";
+  const BOT_USERNAME = "Takopi2613bot";
 
   let bannerEl = null;
   function showBanner(id, n) {
